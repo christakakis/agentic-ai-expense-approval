@@ -1,0 +1,32 @@
+# Ledger-pad theme: green-ruled paper, navy ink, accounting red.
+[theme]
+base = "light"
+primaryColor = "#1B2A47"
+backgroundColor = "#F2F5EE"
+secondaryBackgroundColor = "#E4EBDF"
+textColor = "#1B2A47"
+linkColor = "#2C5A88"
+borderColor = "#C5D3BE"
+dataframeBorderColor = "#C5D3BE"
+dataframeHeaderBackgroundColor = "#E4EBDF"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "4px"
+buttonRadius = "4px"
+font = "Schibsted Grotesk:https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap, sans-serif"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap, monospace"
+headingFontWeights = [750, 650, 600, 600, 600, 600]
+redColor = "#A32A2A"
+greenColor = "#2E6A3E"
+orangeColor = "#8A5A00"
+blueColor = "#2C5A88"
+
+[theme.sidebar]
+backgroundColor = "#E4EBDF"
+secondaryBackgroundColor = "#F2F5EE"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
