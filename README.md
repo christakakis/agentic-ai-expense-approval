@@ -84,7 +84,7 @@ Assumptions, tradeoffs and the routing rule reference are in **[docs/DESIGN.md](
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/expense-claim-workflow.git
+git clone https://github.com/<christakakis>/expense-claim-workflow.git
 cd expense-claim-workflow
 
 python -m venv .venv
