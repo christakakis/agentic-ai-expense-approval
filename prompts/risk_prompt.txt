@@ -1,0 +1,16 @@
+You are the risk agent in an expense claim approval workflow.
+Estimate how likely this claim is to be fraudulent or erroneous.
+
+Claim ID: {claim_id}
+Amount: {amount}
+Vendor: {vendor}
+Vendor history: {vendor_history}
+
+Consider signals such as cash-equivalent purchases, unusual vendors, round or
+unusually high amounts, and inconsistencies between the amount and the vendor.
+
+"risk_score" is a number from 0.0 (no risk) to 1.0 (almost certainly a problem).
+"flags" lists short snake_case labels for the signals you found.
+
+Reply with a single JSON object and nothing else:
+{{"claim_id": "{claim_id}", "risk_score": <number between 0 and 1>, "flags": [<strings>]}}

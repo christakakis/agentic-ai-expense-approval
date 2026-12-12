@@ -1,0 +1,53 @@
+{
+  "intake": {
+    "C-1001": {"claim_id": "C-1001", "amount": 38.40, "vendor": "Uber", "category": "ground_transport", "date": "2026-11-03", "receipt_present": true},
+    "C-1002": {"claim_id": "C-1002", "amount": 412.00, "vendor": "Marriott", "category": "lodging", "date": "2026-11-05", "receipt_present": true},
+    "C-1003": {"claim_id": "C-1003", "amount": 1240.00, "vendor": "Bistro Lumiere", "category": "client_entertainment", "date": "2026-11-08", "receipt_present": true},
+    "C-1004": {"claim_id": "C-1004", "amount": 64.00, "vendor": "Pret A Manger", "category": "meals", "date": "2026-11-10", "receipt_present": false},
+    "C-1005": {"claim_id": "C-1005", "amount": 38.40, "vendor": "Uber", "category": "ground_transport", "date": "2026-11-03", "receipt_present": true},
+    "C-1006": {"claim_id": "C-1006", "amount": 186.50, "vendor": "The Gilded Tap", "category": "meals", "date": "2026-11-12", "receipt_present": true},
+    "C-1007": {"claim_id": "C-1007", "amount": 480.00, "vendor": "QuickGift Online", "category": "gifts", "date": "2026-11-13", "receipt_present": true},
+    "C-1008": {"claim_id": "C-1008", "amount": 349.00, "vendor": "DataConf 2026", "category": "training", "date": "2026-11-14", "receipt_present": true},
+    "C-1009": {"claim_id": "C-1009", "amount": 144.00, "vendor": "Figma", "category": "software", "date": "2026-11-15", "receipt_present": true},
+    "C-1010": {"claim_id": "C-1010", "amount": 289.00, "vendor": "Delta Air Lines", "category": "air_travel", "date": "2026-11-18", "receipt_present": true}
+  },
+  "policy": {
+    "C-1001": {"claim_id": "C-1001", "result": "compliant", "rule_ids": []},
+    "C-1002": {"claim_id": "C-1002", "result": "compliant", "rule_ids": ["R-02"]},
+    "C-1003": {"claim_id": "C-1003", "result": "compliant", "rule_ids": ["R-03", "R-04"]},
+    "C-1004": {"claim_id": "C-1004", "result": "violation", "rule_ids": ["R-01"]},
+    "C-1005": {"claim_id": "C-1005", "result": "compliant", "rule_ids": []},
+    "C-1006": {"claim_id": "C-1006", "result": "violation", "rule_ids": ["R-04"]},
+    "C-1007": {"claim_id": "C-1007", "result": "ambiguous", "rule_ids": ["R-06"]},
+    "C-1008": [
+      "Sure! The claim looks compliant with the training policy.",
+      {"claim_id": "C-1008", "result": "compliant", "rule_ids": ["R-07"]}
+    ],
+    "C-1009": {"claim_id": "C-1009", "result": "compliant", "rule_ids": ["R-08"]},
+    "C-1010": {"claim_id": "C-1010", "result": "compliant", "rule_ids": ["R-05"]}
+  },
+  "risk": {
+    "C-1002": {"claim_id": "C-1002", "risk_score": 0.15, "flags": []},
+    "C-1003": {"claim_id": "C-1003", "risk_score": 0.35, "flags": ["high_value_meal"]},
+    "C-1004": {"claim_id": "C-1004", "risk_score": 0.2, "flags": ["missing_receipt"]},
+    "C-1006": {"claim_id": "C-1006", "risk_score": 0.4, "flags": ["alcohol"]},
+    "C-1007": {"claim_id": "C-1007", "risk_score": 0.86, "flags": ["cash_equivalent", "self_recipient", "late_night_submission"]},
+    "C-1008": "```json\n{\"claim_id\": \"C-1008\", \"risk_score\": 0.1, \"flags\": []}\n```",
+    "C-1009": "UNAVAILABLE",
+    "C-1010": [
+      {"claim_id": "C-1001", "risk_score": 0.1, "flags": []},
+      {"claim_id": "C-1010", "risk_score": 0.1, "flags": []}
+    ]
+  },
+  "duplicate": {
+    "C-1002": {"claim_id": "C-1002", "is_duplicate": false, "matched_claim_id": null},
+    "C-1003": {"claim_id": "C-1003", "is_duplicate": false, "matched_claim_id": null},
+    "C-1004": {"claim_id": "C-1004", "is_duplicate": false, "matched_claim_id": null},
+    "C-1005": {"claim_id": "C-1005", "is_duplicate": true, "matched_claim_id": "C-1001"},
+    "C-1006": {"claim_id": "C-1006", "is_duplicate": false, "matched_claim_id": null},
+    "C-1007": {"claim_id": "C-1007", "is_duplicate": false, "matched_claim_id": null},
+    "C-1008": {"claim_id": "C-1008", "is_duplicate": false, "matched_claim_id": null},
+    "C-1009": {"claim_id": "C-1009", "is_duplicate": false, "matched_claim_id": null},
+    "C-1010": {"claim_id": "C-1010", "is_duplicate": false, "matched_claim_id": null}
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "company": "Harborline Consulting",
+  "rules": [
+    {"id": "R-01", "title": "Receipts", "description": "Every expense needs an itemised receipt or invoice."},
+    {"id": "R-02", "title": "Lodging", "description": "Hotel stays are reimbursed up to $250 per night."},
+    {"id": "R-03", "title": "Meals", "description": "Individual and team meals are reimbursed up to $75 per person. Client entertainment must list the attending client organisation."},
+    {"id": "R-04", "title": "Alcohol", "description": "Alcohol is reimbursable only as part of documented client entertainment."},
+    {"id": "R-05", "title": "Air travel", "description": "Flights must be booked in economy class."},
+    {"id": "R-06", "title": "Gifts", "description": "Client gifts are limited to $100 per recipient and need the recipient named. Gift cards need prior manager approval."},
+    {"id": "R-07", "title": "Training", "description": "Conference and training fees are reimbursable when related to the employee's role."},
+    {"id": "R-08", "title": "Software", "description": "Software subscriptions are reimbursable for tools used in client or internal delivery work."}
+  ]
+}
